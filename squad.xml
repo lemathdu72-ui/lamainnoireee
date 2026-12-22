@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!DOCTYPE squad SYSTEM "squad.dtd">
+<?xml-stylesheet href="squad.xsl" type="text/xsl"?>
+<squad nick="LMN">
+  <name>La Main Noire</name>
+  <email></email>
+  <web></web>
+  <picture>"C:\Users\lemat\OneDrive\Desktop\logo.paa.png"</picture>
+  <title>La Main Noire</title>
+  <member id="76561199250893495" nick="Mathieu Para">
+    <name>Mathieu Para</name>
+    <email></email>
+    <icq></icq>
+    <remark></remark>
+  </member>
+</squad>
